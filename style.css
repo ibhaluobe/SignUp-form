@@ -121,6 +121,9 @@ picture{
     align-items: center;
     gap: 15px;
 }
+.toggle>svg{
+    width: 15px;
+}
 svg{
     width: 25px;
     height: auto;
